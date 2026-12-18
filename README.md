@@ -1,46 +1,37 @@
-<h1 align="center"><img src="https://em-content.zobj.net/source/apple/118/waving-hand-sign_emoji-modifier-fitzpatrick-type-4_1f44b-1f3fd_1f3fd.png" width="25"> Hola</h1>
+<img align="right" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzI3NmUyM3MwdzIxa2MycmhqdGs5cmVtc2p2amhmc3EyM2E0MmliYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vKH4mU0p1leRjYRyjx/giphy.gif" width="180" alt="Gato tecleando en una compu">
 
-<div align="center">
+## Hola, soy Camila
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Victor+Mono&size=14&duration=4000&pause=1000&color=C8FDC6CE&center=true&width=435&lines=Analista+Programadora+en+Desarrollo+de+Aplicaciones;Desarrollando+con+Next.js,+Tailwind,+TypeScript;Apasionada+por+las+aplicaciones+eficientes)](https://git.io/typing-svg)
+Analista de Sistemas y desarrolladora de software. Trabajo en una mutual de Junín y por mi cuenta.
 
-</div>
+### En qué ando
 
-<picture><img align="right" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzI3NmUyM3MwdzIxa2MycmhqdGs5cmVtc2p2amhmc3EyM2E0MmliYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vKH4mU0p1leRjYRyjx/giphy.gif" width="200px"></picture>
+Reemplazando el sistema de gestión de [AMA](https://amajunin.com.ar), que corría en Clipper:
 
-<br><br>
+- **Migración:** 4,7 millones de registros importados con Python. Los `.dbf` más grandes los leo con un lector propio, porque la librería que usaba los cortaba sin avisar.
+- **Sistema nuevo:** PHP + MariaDB, en uso diario en cuatro áreas.
+- **Portal de médicos** para cargar sus anotaciones.
+- **Automatizaciones** de tareas que antes se hacían a mano.
 
-- <img src="https://em-content.zobj.net/source/apple/391/woman-technologist-light-skin-tone_1f469-1f3fb-200d-1f4bb.png" width="18px"> Actualmente estoy trabajando en `Desarrollo Web`.
-- <img src="https://em-content.zobj.net/source/apple/391/envelope-with-arrow_1f4e9.png" width="18px"> Contactame por <a href="mailto:arce.b.camila@gmail.com" target="_blank">Gmail</a> ó <a href="https://www.linkedin.com/in/camilabarce/" target="_blank">LinkedIn</a>.
+### Proyectos
 
+- [camilaarce.ar](https://camilaarce.ar): mi web, en Next.js + TypeScript, publicada en Cloudflare Pages.
+- [mariarosagiuliani.com.ar](https://mariarosagiuliani.com.ar): tienda de talleres con cobros por Mercado Pago y PayPal, ingreso de usuarias y panel de administración. Next.js, Prisma y PostgreSQL.
+- [amajunin.com.ar](https://amajunin.com.ar): web pública de la mutual, con deploy por GitHub Actions y formularios protegidos con Cloudflare Turnstile.
 
-<br><br><br><br><br><br>
+### Stack
 
-### <div align="center"> <img src = "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWc4ejBpbDd2MGRudnlwd2N5MmQ0aHY1NDFlbHZmaDFwNTVxdXo3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HV0tHmPREaD0sIixmg/giphy.gif" width = 50px> Tecnologías que más utilizo </div> 
-<br>
-<div align="center">
+| | |
+|---|---|
+| **Análisis** | Relevamiento · Modelado de datos · Migración de datos · Pruebas con usuarios · Scrum |
+| **Desarrollo** | PHP · Python · Node.js · Express · TypeScript · React · Next.js · Angular · Tailwind CSS · Bootstrap |
+| **Datos y deploy** | MySQL · MariaDB · PostgreSQL · MongoDB · Prisma · Git · GitHub Actions · Docker · Google Cloud Run · Cloudflare |
+| **Herramientas** | Claude Code · v0 · Notion · Trello · Markdown · Figma · Mercado Pago · PayPal |
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-</div>
+### Contacto
 
-<br>
+Si creés que puedo sumar en tu equipo o tu proyecto, escribime.
 
-###  
+[hola@camilaarce.ar](mailto:hola@camilaarce.ar) · [camilaarce.ar](https://camilaarce.ar) · [LinkedIn](https://www.linkedin.com/in/camilabarce/)
 
+<sub>De noche pongo música. Si buscás bien en la web, hay una cabina escondida.</sub>
