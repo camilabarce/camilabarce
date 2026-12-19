@@ -11,7 +11,7 @@
 <br><br>
 
 - <img src="https://em-content.zobj.net/source/apple/391/woman-technologist-light-skin-tone_1f469-1f3fb-200d-1f4bb.png" width="18px"> Actualmente estoy migrando un sistema de `Clipper` a `PHP` + `MariaDB`.
-- <img src="https://em-content.zobj.net/source/apple/391/envelope-with-arrow_1f4e9.png" width="18px"> Contactame por <a href="mailto:hola@camilaarce.ar" target="_blank">hola@camilaarce.ar</a> ó <a href="https://www.linkedin.com/in/camilabarce/" target="_blank">LinkedIn</a>.
+- <img src="https://em-content.zobj.net/source/apple/391/envelope-with-arrow_1f4e9.png" width="18px"> Contactame por <a href="mailto:hola@camilaarce.ar" target="_blank">hola@camilaarce.ar</a> ó <a href="https://www.linkedin.com/in/camilabarce/" target="_blank">LinkedIn</a> · Mi web: <a href="https://camilaarce.ar" target="_blank">camilaarce.ar</a>
 
 
 <br><br><br><br><br><br>
